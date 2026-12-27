@@ -1,0 +1,10 @@
+Dropcast End User License Agreement (EULA)
+
+Copyright (c) 2026 Vishal Kumar Shah. All rights reserved.
+
+This software and its associated documentation files ("Dropcast") are proprietary and confidential.
+
+1. Beta License Grant: You are granted a limited, non-exclusive, non-transferable, revocable license to download and use the compiled Dropcast binary on macOS solely for personal, non-commercial evaluation during the public beta period, subject to the built-in 10-minute per-movie playback limit per 24 hours.
+2. Restrictions: You may not copy, modify, reverse engineer, decompile, disassemble, redistribute, sell, sublicense, or remove or circumvent any usage limits or licensing mechanisms in Dropcast, except as expressly permitted by applicable law.
+3. Third-Party Software: Dropcast embeds Sparkle (MIT License). See THIRD_PARTY_NOTICES.md for details.
+4. Disclaimer of Warranty: Dropcast is provided "AS IS", without warranty of any kind, express or implied. In no event shall Vishal Kumar Shah be liable for any claim, damages, or other liability arising from the use of the software.

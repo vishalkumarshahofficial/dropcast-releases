@@ -1,0 +1,31 @@
+name: Bug Report
+description: Report a problem with Dropcast
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Dropcast Version
+      placeholder: "e.g. 1.0.0 Beta 1 (Build 1)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS Version & Mac Model
+      placeholder: "e.g. macOS 15.2, MacBook Pro M2 / Intel"
+    validations:
+      required: true
+  - type: input
+    id: tv
+    attributes:
+      label: TV / Chromecast Model
+      placeholder: "e.g. Sony Bravia Android TV, Chromecast with Google TV"
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue, file format (.mp4, .mkv, etc.), and steps to reproduce.
+    validations:
+      required: true
